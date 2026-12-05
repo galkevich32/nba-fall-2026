@@ -10,11 +10,11 @@ In 2021, by allowing athletes to profit from their personal brand (Name, Image, 
 
 The analysis processes primary datasets containing all the international players that saw action in each NBA season since 1996-97. We look for composition shifts and year-over-year changes:
 
-- * **College vs. Non-College Analysis**:
+* **College vs. Non-College Analysis**:
 
 Evaluates player background by identifying whether a recorded `COLLEGE` entry is present versus missing (`NaN`), calculating seasonal counts/percentage shares
 
-- * **Draft Status Analysis**:
+* **Draft Status Analysis**:
 
 Evaluates player background by tracking drafted versus undrafted player seasonal counts/percentage shares
 
